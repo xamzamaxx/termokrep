@@ -1,0 +1,6 @@
+{
+  "name": "ТермоКреп — Зонты для утепления домов и квартир",
+  "description": "Интернет-магазин фасадных тарельчатых дюбелей-зонтов с калькулятором длины и расхода для бетона, кирпича, газобетона и балконов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
